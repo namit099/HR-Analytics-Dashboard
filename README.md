@@ -89,3 +89,8 @@ README.md – Project documentation.
 Conclusion
 
 This project demonstrates how Power BI can be used to analyze HR data, identify employee attrition trends and communicate useful business insights through interactive dashboards.
+Download Power BI Dashboard
+
+Click below to download and explore my interactive HR Analytics Dashboard.
+
+[Download HR Analytics Dashboard (.pbix)](./HR%20analytics.pbix%20final.pbix)
