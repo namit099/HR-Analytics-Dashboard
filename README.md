@@ -1,6 +1,8 @@
 This project focuses on analyzing employee data and understanding employee attrition using Microsoft Power BI. The dashboard provides insights into workforce trends and helps identify factors that may contribute to employee turnover.
 
 Dashboard Preview
+<img width="1167" height="657" alt="Screenshot 2026-12-24 122804" src="https://github.com/user-attachments/assets/56aa87e2-34d4-432d-9735-58eb477242ed" />
+
 
 The dashboard provides an interactive view of employee attrition across different categories.
 
